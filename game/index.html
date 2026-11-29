@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ember Clash — two-player fighting game</title>
+<style>
+  body { margin: 0; background: #14101c; color: #f2e9d8; font-family: Georgia, serif; text-align: center; }
+  h1 { margin: 10px 0 2px; font-size: 28px; letter-spacing: 4px; color: #ffb347; }
+  .sub { font-size: 13px; color: #b9a888; margin-bottom: 8px; }
+  canvas { background: #201830; border: 3px solid #ffb347; border-radius: 6px; max-width: 96vw; }
+  .controls { font-size: 13px; line-height: 1.7; color: #d8cbb0; }
+  .controls b { color: #ffb347; }
+  .mousebar { margin: 8px 0 14px; }
+  .mousebar button { background: #3a2a55; color: #f2e9d8; border: 1px solid #ffb347; border-radius: 5px;
+    padding: 6px 12px; margin: 0 3px; font-family: inherit; cursor: pointer; }
+  .mousebar button:active { background: #ffb347; color: #14101c; }
+</style>
+</head>
+<body>
+<h1>EMBER CLASH</h1>
+<div class="sub">PYRO vs TERRA — first to win 2 rounds. Block, read your foe, land the heavy.</div>
+<canvas id="stage" width="960" height="540"></canvas>
+<div class="mousebar" id="mousebar">
+  <button data-act="left">◀ Move</button>
+  <button data-act="right">Move ▶</button>
+  <button data-act="jump">Jump</button>
+  <button data-act="block">Block</button>
+  <button data-act="jab">Jab</button>
+  <button data-act="heavy">Heavy</button>
+  <button data-act="kick">Sweep Kick</button>
+  <button data-act="special">Ember Wave</button>
+  <button data-act="cpu">CPU foe: on</button>
+  <button data-act="reset">Restart match</button>
+</div>
+<div class="controls">
+  <b>Player 1 (Pyro):</b> A/D move · W jump · S block · F jab · G heavy · H sweep kick · T ember wave<br>
+  <b>Player 2 (Terra):</b> ←/→ move · ↑ jump · ↓ block · , jab · . heavy · / sweep kick · ' stone wave
+</div>
+<script type="module" src="src/game.js"></script>
+</body>
+</html>
